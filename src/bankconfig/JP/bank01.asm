@@ -126,7 +126,7 @@
 
 .INCLUDE "text/print_number-jp.asm"
 
-.INCLUDE "unknown/C1/C11404.asm"
+.INCLUDE "unknown/mother2/C11404.asm"
 
 .INCLUDE "text/set_current_window_padding.asm"
 
@@ -134,7 +134,7 @@
 
 .INCLUDE "text/print_string-jp.asm"
 
-.INCLUDE "unknown/C1/C10F40.asm"
+.INCLUDE "text/clear_window.asm"
 
 .INCLUDE "text/clear_focus_window.asm"
 
@@ -218,7 +218,7 @@
 
 .INCLUDE "misc/resume_hp_pp_rolling.asm"
 
-.INCLUDE "unknown/C1/C12D17.asm"
+.INCLUDE "text/hp_pp_window/flipout.asm"
 
 .INCLUDE "text/window_tick-jp.asm"
 
@@ -230,9 +230,9 @@
 
 .INCLUDE "overworld/check.asm"
 
-.INCLUDE "unknown/C1/C1339E.asm"
+.INCLUDE "text/create_inventory_window.asm"
 
-.INCLUDE "unknown/C1/C133A7.asm"
+.INCLUDE "text/create_item_targetting_window.asm"
 
 .INCLUDE "overworld/open_menu-jp.asm"
 
@@ -626,9 +626,9 @@
 
 .INCLUDE "text/print_item_name.asm"
 
-.INCLUDE "unknown/C1/C19249.asm"
+.INCLUDE "text/display_stat.asm"
 
-.INCLUDE "unknown/C1/C1931B-jp.asm"
+.INCLUDE "text/display_character_name-jp.asm"
 
 .INCLUDE "text/open_equip_select_menu.asm"
 
@@ -642,7 +642,7 @@
 
 .INCLUDE "unknown/C1/C19A11.asm"
 
-.INCLUDE "unknown/C1/C19A43-jp.asm"
+.INCLUDE "text/display_escargo_express_items-jp.asm"
 
 .INCLUDE "text/set_hppp_window_mode_item.asm"
 
