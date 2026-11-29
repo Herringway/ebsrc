@@ -443,7 +443,7 @@ LOCALEINCLUDE "flyovers.symbols.asm"
 
 .INCLUDE "text/free_tile_safe.asm"
 
-.INCLUDE "text/render_vfw_character_to_window.asm"
+.INCLUDE "text/render_vwf_character_to_window.asm"
 
 .INCLUDE "text/get_text_width.asm"
 
