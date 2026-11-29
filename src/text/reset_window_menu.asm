@@ -51,7 +51,7 @@ RESET_WINDOW_MENU:
 	STA a:window_stats::option_count,Y
 	STA a:window_stats::current_option,Y
 	LDA #1
-	STA a:window_stats::unknown49,Y
+	STA a:window_stats::menu_columns,Y
 	STA a:window_stats::menu_page_number,Y
 @UNKNOWN2:
 	END_C_FUNCTION
