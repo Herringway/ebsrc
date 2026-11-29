@@ -870,7 +870,7 @@
 
 .INCLUDE "system/copy_map_palette_fade.asm"
 
-.INCLUDE "data/unknown/C0A20C.asm"
+.INCLUDE "data/animated_map_palette_buffers.asm"
 
 .INCLUDE "overworld/find_npc_entity.asm"
 
