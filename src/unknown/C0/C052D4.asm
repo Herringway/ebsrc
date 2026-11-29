@@ -125,8 +125,8 @@ UNKNOWN_C052D4:
 	LDA @LOCAL09
 	STA __BSS_START__+char_struct::position_index,Y
 	LDA #.LOWORD(-1)
-	STA __BSS_START__+char_struct::unknown63 + 2,Y
-	STA __BSS_START__+char_struct::unknown53 + 2,Y
+	STA __BSS_START__+char_struct::walking_style,Y
+	STA __BSS_START__+char_struct::last_walking_style,Y
 	LDA @LOCAL03
 	ASL
 	STA @VIRTUAL02
