@@ -16,9 +16,9 @@ SET_PARTY_DIRECTION:
 	CLC
 	ADC #.LOWORD(GAME_STATE)
 	TAX
-	LDA a:game_state::unknown96,X
+	LDA a:game_state::party_member_index,X
 .ELSE
-	LDA GAME_STATE + game_state::unknown96,Y
+	LDA GAME_STATE + game_state::party_member_index,Y
 .ENDIF
 	AND #$00FF
 	STA @VIRTUAL04
@@ -32,10 +32,10 @@ SET_PARTY_DIRECTION:
 	CLC
 	ADC #.LOWORD(GAME_STATE)
 	TAX
-	LDA a:game_state::unknownA2,X
+	LDA a:game_state::party_entities,X
 .ELSE
 	TAX
-	LDA GAME_STATE + game_state::unknownA2,X
+	LDA GAME_STATE + game_state::party_entities,X
 .ENDIF
 	STA @LOCAL00
 	ASL
@@ -48,7 +48,7 @@ SET_PARTY_DIRECTION:
 	LDA @VIRTUAL02
 	STA __BSS_START__,X
 	LDA @LOCAL00
-	JSL UNKNOWN_C0A780
+	JSL UPDATE_ENTITY_SPRITE_FRAME
 @UNKNOWN3:
 	LDY @LOCAL01
 	INY

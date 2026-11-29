@@ -45,7 +45,7 @@
 
 .INCLUDE "data/sram_signature.asm"
 
-.INCLUDE "data/unknown/EF05A6.asm"
+.INCLUDE "data/sram_slot_bitmasks.asm"
 
 .INCLUDE "system/saves/erase_save_block.asm"
 
@@ -273,13 +273,13 @@ LOCALEINCLUDE "text_data/UNKNOWN7.ebtxt"
 
 .INCLUDE "system/debug/save_replay_save_slot.asm"
 
-.INCLUDE "unknown/EF/EFE873.asm"
+.INCLUDE "system/debug/restore_rng_and_frame_counter.asm"
 
 .INCLUDE "system/debug/store_persistent_replay_state.asm"
 
 .INCLUDE "system/debug/load_replay_save_slot.asm"
 
-.INCLUDE "unknown/EF/EFEA23.asm"
+.INCLUDE "system/debug/backup_leader_position.asm"
 
 .INCLUDE "system/debug/start_replay.asm"
 
@@ -289,7 +289,7 @@ LOCALEINCLUDE "text_data/UNKNOWN7.ebtxt"
 
 .INCLUDE "system/debug/check_position_overlay_background.asm"
 
-.INCLUDE "data/unknown/EFEB1D.asm"
+.INCLUDE "data/check_position_overlay_background_hdma_table.asm"
 
 .INCLUDE "system/debug/debug_clear_hdma.asm"
 
@@ -298,7 +298,7 @@ LOCALEINCLUDE "text_data/UNKNOWN7.ebtxt"
 DEBUG_MENU_FONT:
 	BINARY "fonts/debug.gfx"
 
-.INCLUDE "data/unknown/EFEF70.asm"
+.INCLUDE "data/unused/EFEF70.asm"
 
 .INCLUDE "data/debug/debug_font_palette.asm"
 
@@ -307,7 +307,7 @@ DEBUG_CURSOR_GRAPHICS:
 
 .INCLUDE "data/unknown/EFF0D7.asm"
 
-.INCLUDE "data/unknown/EFF1BB.asm"
+.INCLUDE "data/debug_menu_palettes.asm"
 
 .INCLUDE "data/unknown_version_string.asm"
 

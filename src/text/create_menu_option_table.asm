@@ -42,7 +42,7 @@ CREATE_MENU_OPTION_TABLE:
 	CMP #.LOWORD(-1)
 	BEQL @UNKNOWN24
 	LDA @LOCAL0B
-	LDY #window_stats::unknown49
+	LDY #window_stats::menu_columns
 	STA (@LOCAL0A),Y
 	LDA __BSS_START__,X
 	OPTIMIZED_MULT @VIRTUAL04, .SIZEOF(menu_option)
@@ -351,7 +351,7 @@ CREATE_MENU_OPTION_TABLE:
 	DEY
 	LDX #0
 	TXA
-	JSL UNKNOWN_C10BFE
+	JSL CREATE_NEW_MENU_OPTION_AT_POSITION_WITH_USER_DATA_FAR
 	LDY #window_stats::option_count ; also .SIZEOF(menu_option) for the following multiplication
 	LDA (@LOCAL0A),Y
 	JSL MULT168
