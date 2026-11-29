@@ -2042,7 +2042,11 @@ SPRITE_GROUP_PALETTES:
 	.INCLUDE "data/text/window_configuration_table.asm"
 .ENDIF
 
-.INCLUDE "data/unknown/C3E3F8.asm"
+.INCLUDE "data/text/hppp_meter_label_tiles.asm"
+
+.INCLUDE "data/unknown/C3E400.asm"
+
+.INCLUDE "data/text/selection_cursor_tiles.asm"
 
 .INCLUDE "data/auto_battle_arrangement.asm"
 
@@ -2074,7 +2078,7 @@ SPRITE_GROUP_PALETTES:
 	.INCLUDE "text/print_battler_article.asm"
 	
 	.IF .DEFINED(PROTOTYPE19950327)
-		.INCLUDE "unknown/C2/C209A0.asm"
+		.INCLUDE "text/remove_window_from_screen_old.asm"
 	.ENDIF
 	
 	.INCLUDE "text/reset_window_menu.asm"
