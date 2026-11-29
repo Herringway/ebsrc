@@ -2018,7 +2018,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/map/transition_directions.asm"
 
-.INCLUDE "data/unknown/C3E1E0.asm"
+.INCLUDE "data/unused/C3E1E0.asm"
 
 .INCLUDE "data/map/staircase_entry_directions.asm"
 
