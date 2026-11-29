@@ -2744,7 +2744,7 @@ BATTLE_ROUTINE:
 	SEP #PROC_FLAGS::ACCUM8
 	LDA #12
 	LDX CURRENT_ATTACKER
-	STA a:battler::unknown73,X
+	STA a:battler::enemy_attack_flash_frames,X
 	LDX #0
 	STX @LOCAL07
 	BRA @UNKNOWN193
