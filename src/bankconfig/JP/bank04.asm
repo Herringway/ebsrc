@@ -297,7 +297,7 @@ LOCALEINCLUDE "flyovers.symbols.asm"
 
 .INCLUDE "data/overworld_sprite_template_pointers.asm"
 
-.INCLUDE "data/graphics/overworld_sprite_templates.asm"
+.INCLUDE "data/overworld_sprite_templates.asm"
 
 .INCLUDE "overworld/set_party_tick_callbacks.asm"
 
