@@ -9,7 +9,7 @@ PSI_TELEPORT_ALPHA_LEADER_TICK:
 	STACK_RESERVE_INT16
 	END_STACK_VARS
 	LDA #1
-	STA GAME_STATE + game_state::unknown90
+	STA GAME_STATE + game_state::special_game_state
 	LDA #0
 	JSL MAP_INPUT_TO_DIRECTION
 	STA @VIRTUAL02
@@ -40,7 +40,7 @@ PSI_TELEPORT_ALPHA_LEADER_TICK:
 @UNKNOWN2:
 	LDA @VIRTUAL02
 	JSR PSI_TELEPORT_UPDATE_SPEED
-	LDA GAME_STATE + game_state::unknown80
+	LDA GAME_STATE + game_state::leader_x_coord_fraction
 	STA @VIRTUAL0A
 	LDA GAME_STATE+game_state::leader_x_coord
 	STA @VIRTUAL0A+2
@@ -48,7 +48,7 @@ PSI_TELEPORT_ALPHA_LEADER_TICK:
 	CLC
 	ADD_INT_ASSIGN @VIRTUAL06, @VIRTUAL0A
 	MOVE_INT @VIRTUAL06, PSI_TELEPORT_NEXT_X
-	LDA GAME_STATE + game_state::unknown84
+	LDA GAME_STATE + game_state::leader_y_coord_fraction
 	STA @VIRTUAL0A
 	LDA GAME_STATE+game_state::leader_y_coord
 	STA @VIRTUAL0A+2
@@ -83,12 +83,12 @@ PSI_TELEPORT_ALPHA_LEADER_TICK:
 	BEQ @UNKNOWN5
 	MOVE_INT PSI_TELEPORT_NEXT_X, @VIRTUAL06
 	LDA @VIRTUAL06
-	STA GAME_STATE + game_state::unknown80
+	STA GAME_STATE + game_state::leader_x_coord_fraction
 	LDA @VIRTUAL06+2
 	STA GAME_STATE+game_state::leader_x_coord
 	MOVE_INT PSI_TELEPORT_NEXT_Y, @VIRTUAL06
 	LDA @VIRTUAL06
-	STA GAME_STATE + game_state::unknown84
+	STA GAME_STATE + game_state::leader_y_coord_fraction
 	LDA @VIRTUAL06+2
 	STA GAME_STATE+game_state::leader_y_coord
 @UNKNOWN5:
