@@ -305,7 +305,7 @@ DEBUG_MENU_FONT:
 DEBUG_CURSOR_GRAPHICS:
 	BINARY "debug_cursor.gfx"
 
-.INCLUDE "data/unknown/EFF0D7.asm"
+.INCLUDE "data/unused/EFF0D7.asm"
 
 .INCLUDE "data/debug_menu_palettes.asm"
 

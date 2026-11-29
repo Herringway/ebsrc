@@ -1136,7 +1136,7 @@
 
 .INCLUDE "overworld/actionscript/update_active_gift_box_state.asm"
 
-.INCLUDE "unknown/C0/C0C35D.asm"
+.INCLUDE "overworld/actionscript/test_party_leader_has_moved.asm"
 
 .INCLUDE "overworld/test_party_leader_distance_far.asm"
 
