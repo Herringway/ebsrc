@@ -1282,9 +1282,9 @@
 
 .INCLUDE "overworld/teleport/psi_teleport_fail.asm"
 
-.INCLUDE "overworld/teleport/teleport_freezeobjects.asm"
+.INCLUDE "overworld/teleport/psi_teleport_freeze_objects.asm"
 
-.INCLUDE "overworld/teleport/teleport_freezeobjects2.asm"
+.INCLUDE "overworld/teleport/psi_teleport_freeze_objects_loop.asm"
 
 .INCLUDE "overworld/teleport/teleport_mainloop.asm"
 
