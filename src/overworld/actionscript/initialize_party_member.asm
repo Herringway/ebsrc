@@ -32,10 +32,10 @@ ACTIONSCRIPT_INITIALIZE_PARTY_MEMBER:
 	ADC #.LOWORD(PARTY_CHARACTERS)
 	TAX
 	LDA @VIRTUAL02
-	STA a:char_struct::unknown59,X
+	STA a:char_struct::entity_slot,X
 	LDY @LOCAL00
 	LDA ENTITY_SCRIPT_VAR0_TABLE,Y
-	STA a:char_struct::unknown53,X
+	STA a:char_struct::character_id,X
 	STZ a:char_struct::unknown57,X
 	LDA #.LOWORD(-1)
 	STA a:char_struct::unknown92,X
