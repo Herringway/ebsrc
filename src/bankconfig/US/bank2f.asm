@@ -165,7 +165,7 @@
 
 .INCLUDE "data/sprite_grouping_data.asm"
 
-.INCLUDE "data/unknown/EF4A40.asm"
+.INCLUDE "data/sound_stone_orbit_sprite_distances.asm"
 
 LOCALEINCLUDE "text_data/EEXPLPSI.ebtxt"
 
@@ -305,7 +305,7 @@ DEBUG_MENU_FONT:
 DEBUG_CURSOR_GRAPHICS:
 	BINARY "debug_cursor.gfx"
 
-.INCLUDE "data/unknown/EFF0D7.asm"
+.INCLUDE "data/unused/EFF0D7.asm"
 
 .INCLUDE "data/debug_menu_palettes.asm"
 
