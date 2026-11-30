@@ -866,7 +866,7 @@
 
 .INCLUDE "system/copy_map_palette_fade.asm"
 
-.INCLUDE "data/unknown/C0A20C.asm"
+.INCLUDE "data/animated_map_palette_buffers.asm"
 
 .INCLUDE "overworld/find_npc_entity.asm"
 
@@ -1096,8 +1096,6 @@
 
 .INCLUDE "data/unknown/C0B2FF.asm"
 
-.INCLUDE "data/unknown/C0B3FF.asm"
-
 .INCLUDE "system/math/cosine_sine.asm"
 
 .INCLUDE "data/sine_table.asm"
@@ -1134,7 +1132,7 @@
 
 .INCLUDE "overworld/actionscript/update_active_gift_box_state.asm"
 
-.INCLUDE "unknown/C0/C0C35D.asm"
+.INCLUDE "overworld/actionscript/test_party_leader_has_moved.asm"
 
 .INCLUDE "overworld/test_party_leader_distance_far.asm"
 
@@ -1144,7 +1142,7 @@
 
 .INCLUDE "overworld/actionscript/test_party_leader_distance_close_intangibility.asm"
 
-.INCLUDE "data/unknown/C0C4CF.asm"
+.INCLUDE "data/map/unused_direction_table.asm"
 
 .INCLUDE "data/map/opposite_directions.asm"
 
