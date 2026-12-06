@@ -294,7 +294,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/354.asm"
 
-.INCLUDE "data/events/C31D2D.asm"
+.INCLUDE "data/events/tasks/var4_animation.asm"
 
 .INCLUDE "data/events/C31D4F.asm"
 
@@ -308,7 +308,11 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/C31DF4.asm"
 
+.INCLUDE "data/events/tasks/fade_out.asm"
+
 .INCLUDE "data/events/C31E2D.asm"
+
+.INCLUDE "data/events/tasks/fade_in.asm"
 
 .INCLUDE "data/events/scripts/360.asm"
 
@@ -690,11 +694,13 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/800.asm"
 
+.INCLUDE "data/events/wait_credits_tiles.asm"
+
 .INCLUDE "data/events/scripts/801.asm"
 
-.INCLUDE "data/events/C35F8B.asm"
+.INCLUDE "data/events/tasks/animate_cast_sprite.asm"
 
-.INCLUDE "data/events/C35FB6.asm"
+.INCLUDE "data/events/cast_scene_stand_in_place.asm"
 
 .INCLUDE "data/events/C35FCD.asm"
 
@@ -850,7 +856,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/596.asm"
 
-.INCLUDE "data/events/tasks/C36D18.asm"
+.INCLUDE "data/events/tasks/trigger_talk_text_on_collision.asm"
 
 .INCLUDE "data/events/scripts/597.asm"
 
@@ -1204,6 +1210,8 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/757.asm"
 
+.INCLUDE "data/events/tasks/run_swirl.asm"
+
 .INCLUDE "data/events/scripts/758.asm"
 
 .INCLUDE "data/events/scripts/759.asm"
@@ -1217,6 +1225,8 @@ SPRITE_GROUP_PALETTES:
 .INCLUDE "data/events/scripts/763.asm"
 
 .INCLUDE "data/events/scripts/764.asm"
+
+.INCLUDE "data/events/tasks/random_facing.asm"
 
 .INCLUDE "data/events/scripts/862.asm"
 
@@ -1300,13 +1310,15 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/772.asm"
 
-.INCLUDE "data/events/C39E01.asm"
+.INCLUDE "data/events/actionscript_wait_battle_finished.asm"
 
 .INCLUDE "data/events/scripts/773.asm"
 
 .INCLUDE "data/events/scripts/774.asm"
 
 .INCLUDE "data/events/scripts/775.asm"
+
+.INCLUDE "data/events/tasks/to_be_cont_oval_close.asm"
 
 .INCLUDE "data/events/scripts/777.asm"
 
@@ -1350,39 +1362,45 @@ SPRITE_GROUP_PALETTES:
 	.INCLUDE "data/events/scripts/894.asm"
 .ENDIF
 
-.INCLUDE "data/events/C3A09F.asm"
+.INCLUDE "data/events/tasks/aniamte_d8f2.asm"
 
-.INCLUDE "data/events/C3A0B2.asm"
+.INCLUDE "data/events/tasks/aniamte_d24f2.asm"
 
-.INCLUDE "data/events/C3A0C5.asm"
+.INCLUDE "data/events/tasks/aniamte_d12f2.asm"
 
-.INCLUDE "data/events/C3A0D8.asm"
+.INCLUDE "data/events/tasks/aniamte_d9f2.asm"
 
-.INCLUDE "data/events/C3A12E.asm"
+.INCLUDE "data/events/tasks/aniamte_d6f2.asm"
+
+.INCLUDE "data/events/tasks/aniamte_d2f2.asm"
+
+.INCLUDE "data/events/tasks/aniamte_d8f2_toggle.asm"
+
+.INCLUDE "data/events/tasks/animate_dvar4f2.asm"
 
 .INCLUDE "data/events/C3A15E.asm"
 
 .INCLUDE "data/events/C3A17B.asm"
 
-.INCLUDE "data/events/C3A18F.asm"
+.INCLUDE "data/events/tasks/set_walking_speed_slow_animation.asm"
 
-.INCLUDE "data/events/C3A1A3.asm"
+.INCLUDE "data/events/tasks/set_walking_speed_normal_animation.asm"
 
-.INCLUDE "data/events/C3A1B7.asm"
+.INCLUDE "data/events/tasks/set_walking_speed_fast_animation.asm"
 
-.INCLUDE "data/events/C3A1CB.asm"
+.INCLUDE "data/events/tasks/set_walking_speed_very_fast_animatio.asm"
 
-.INCLUDE "data/events/C3A1DF.asm"
+.INCLUDE "data/events/tasks/set_walking_speed_extremely_fast_animation.asm"
 
 .INCLUDE "data/events/C3A1F3.asm"
 
 .INCLUDE "data/events/scripts/035.asm"
 
-.INCLUDE "data/events/C3A209.asm"
+.INCLUDE "data/events/fade_wait_script.asm"
 
-.INCLUDE "data/events/C3A20E.asm"
+.INCLUDE "data/events/tasks/var0_animation.asm"
 
-.INCLUDE "data/events/C3A262.asm"
+.INCLUDE "data/events/tasks/check_collision.asm"
 
 .INCLUDE "data/events/tasks/null.asm"
 
@@ -1418,7 +1436,19 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/013+014+015+016+017_common_2.asm"
 
-.INCLUDE "data/events/C3A401.asm"
+.INCLUDE "data/events/actionscript_enemy_initialize.asm"
+
+.INCLUDE "data/events/actionscript_grounded_enemy_initialize.asm"
+
+.INCLUDE "data/events/actionscript_flying_enemy_initialize.asm"
+
+.INCLUDE "data/events/tasks/enemy_battle_common.asm"
+
+.INCLUDE "data/events/tasks/enemy_flying_battle_common.asm"
+
+.INCLUDE "data/events/actionscript_handle_battle_cleanup.asm"
+
+.INCLUDE "data/events/actionscript_delete_enemy.asm"
 
 .INCLUDE "data/events/scripts/005.asm"
 
@@ -1448,7 +1478,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/031.asm"
 
-.INCLUDE "data/events/C3AA1E.asm"
+.INCLUDE "data/events/actionscript_move_in_direction.asm"
 
 .INCLUDE "data/events/C3AA2B.asm"
 
@@ -1468,33 +1498,33 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/C3AAB8.asm"
 
-.INCLUDE "data/events/C3AAC2.asm"
+.INCLUDE "data/events/actionscript_set_walking_speed_slow.asm"
 
-.INCLUDE "data/events/C3AAD6.asm"
+.INCLUDE "data/events/actionscript_set_walking_speed_normal.asm"
 
-.INCLUDE "data/events/C3AAEA.asm"
+.INCLUDE "data/events/actionscript_set_walking_speed_fast.asm"
 
-.INCLUDE "data/events/C3AAFE.asm"
+.INCLUDE "data/events/actionscript_set_walking_speed_very_fast.asm"
 
-.INCLUDE "data/events/C3AB12.asm"
+.INCLUDE "data/events/actionscript_set_walking_speed_extremely_fast.asm"
 
 .INCLUDE "data/events/C3AB26.asm"
 
-.INCLUDE "data/events/C3AB37.asm"
+.INCLUDE "data/events/actionscript_make_intangible.asm"
 
-.INCLUDE "data/events/C3AB44.asm"
+.INCLUDE "data/events/actionscript_take_step_towards_destination.asm"
 
-.INCLUDE "data/events/C3AB59.asm"
+.INCLUDE "data/events/actionscript_move_to_location.asm"
 
-.INCLUDE "data/events/C3AB67.asm"
+.INCLUDE "data/events/actionscript_move_to_location_backwards.asm"
 
-.INCLUDE "data/events/C3AB8A.asm"
+.INCLUDE "data/events/actionscript_wait_for_leader_approach.asm"
 
-.INCLUDE "data/events/C3AB94.asm"
+.INCLUDE "data/events/actionscript_wait_for_leader_retreat.asm"
 
-.INCLUDE "data/events/C3AB9E.asm"
+.INCLUDE "data/events/actionscript_wander_within_bounds.asm"
 
-.INCLUDE "data/events/C3ABE0.asm"
+.INCLUDE "data/events/wait_for_fade_end.asm"
 
 .INCLUDE "data/events/scripts/476.asm"
 
@@ -1524,7 +1554,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/046.asm"
 
-.INCLUDE "data/events/C3AFA3.asm"
+.INCLUDE "data/events/tasks/party_look.asm"
 
 .INCLUDE "data/events/scripts/055.asm"
 
@@ -1562,7 +1592,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/063.asm"
 
-.INCLUDE "data/events/C3B431.asm"
+.INCLUDE "data/events/tasks/destroy_if_far_set_flag10.asm"
 
 .INCLUDE "data/events/scripts/064.asm"
 
