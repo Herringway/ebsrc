@@ -1362,25 +1362,25 @@ SPRITE_GROUP_PALETTES:
 	.INCLUDE "data/events/scripts/894.asm"
 .ENDIF
 
-.INCLUDE "data/events/tasks/aniamte_d8f2.asm"
+.INCLUDE "data/events/tasks/animate_d8f2.asm"
 
-.INCLUDE "data/events/tasks/aniamte_d24f2.asm"
+.INCLUDE "data/events/tasks/animate_d24f2.asm"
 
-.INCLUDE "data/events/tasks/aniamte_d12f2.asm"
+.INCLUDE "data/events/tasks/animate_d12f2.asm"
 
-.INCLUDE "data/events/tasks/aniamte_d9f2.asm"
+.INCLUDE "data/events/tasks/animate_d9f2.asm"
 
-.INCLUDE "data/events/tasks/aniamte_d6f2.asm"
+.INCLUDE "data/events/tasks/animate_d6f2.asm"
 
-.INCLUDE "data/events/tasks/aniamte_d2f2.asm"
+.INCLUDE "data/events/tasks/animate_d2f2.asm"
 
-.INCLUDE "data/events/tasks/aniamte_d8f2_toggle.asm"
+.INCLUDE "data/events/tasks/animate_d8f2_toggle.asm"
 
 .INCLUDE "data/events/tasks/animate_dvar4f2.asm"
 
-.INCLUDE "data/events/C3A15E.asm"
+.INCLUDE "data/events/tasks/C3A15E.asm"
 
-.INCLUDE "data/events/C3A17B.asm"
+.INCLUDE "data/events/tasks/C3A17B.asm"
 
 .INCLUDE "data/events/tasks/set_walking_speed_slow_animation.asm"
 
@@ -1388,11 +1388,11 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/tasks/set_walking_speed_fast_animation.asm"
 
-.INCLUDE "data/events/tasks/set_walking_speed_very_fast_animatio.asm"
+.INCLUDE "data/events/tasks/set_walking_speed_very_fast_animation.asm"
 
 .INCLUDE "data/events/tasks/set_walking_speed_extremely_fast_animation.asm"
 
-.INCLUDE "data/events/C3A1F3.asm"
+.INCLUDE "data/events/tasks/C3A1F3.asm"
 
 .INCLUDE "data/events/scripts/035.asm"
 
