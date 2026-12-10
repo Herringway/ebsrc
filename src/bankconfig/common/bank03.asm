@@ -112,8 +112,6 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/265.asm"
 
-.INCLUDE "data/events/C3098B.asm"
-
 .INCLUDE "data/events/scripts/266.asm"
 
 .INCLUDE "data/events/scripts/267.asm"
@@ -156,6 +154,8 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/285.asm"
 
+.INCLUDE "data/events/scripts/284+285_common.asm"
+
 .INCLUDE "data/events/scripts/286.asm"
 
 .INCLUDE "data/events/scripts/287.asm"
@@ -173,6 +173,8 @@ SPRITE_GROUP_PALETTES:
 .INCLUDE "data/events/scripts/293.asm"
 
 .INCLUDE "data/events/scripts/294.asm"
+
+.INCLUDE "data/events/tasks/C31055.asm"
 
 .INCLUDE "data/events/scripts/295.asm"
 
@@ -400,7 +402,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/396.asm"
 
-.INCLUDE "data/events/C32CD2.asm"
+.INCLUDE "data/events/tasks/C32CD2.asm"
 
 .INCLUDE "data/events/scripts/399.asm"
 
@@ -476,7 +478,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/439.asm"
 
-.INCLUDE "data/events/C33549.asm"
+.INCLUDE "data/events/tasks/C33549.asm"
 
 .INCLUDE "data/events/scripts/440.asm"
 
@@ -496,6 +498,8 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/448.asm"
 
+.INCLUDE "data/events/tasks/C33B77.asm"
+
 .INCLUDE "data/events/scripts/449.asm"
 
 .INCLUDE "data/events/scripts/450.asm"
@@ -505,8 +509,6 @@ SPRITE_GROUP_PALETTES:
 .INCLUDE "data/events/scripts/452.asm"
 
 .INCLUDE "data/events/C33BFB.asm"
-
-.INCLUDE "data/events/C33C18.asm"
 
 .INCLUDE "data/events/C33C1D.asm"
 
@@ -522,7 +524,11 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/481.asm"
 
+.INCLUDE "data/events/tasks/C33EB6.asm"
+
 .INCLUDE "data/events/scripts/482.asm"
+
+.INCLUDE "data/events/tasks/C33EFF.asm"
 
 .INCLUDE "data/events/scripts/480.asm"
 
@@ -552,6 +558,10 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/495.asm"
 
+.INCLUDE "data/events/actionscript_leaves.asm"
+
+.INCLUDE "data/events/tasks/C34233.asm"
+
 .INCLUDE "data/events/scripts/496.asm"
 
 .INCLUDE "data/events/scripts/497.asm"
@@ -563,6 +573,8 @@ SPRITE_GROUP_PALETTES:
 .INCLUDE "data/events/scripts/531.asm"
 
 .INCLUDE "data/events/scripts/501+531_common.asm"
+
+.INCLUDE "data/events/tasks/C3436D.asm"
 
 .INCLUDE "data/events/scripts/532.asm"
 
@@ -578,9 +590,19 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/499.asm"
 
-.INCLUDE "data/events/scripts/499+500_common.asm"
+.INCLUDE "data/events/actionscript_delivery.asm"
+
+.INCLUDE "data/events/tasks/C3447A.asm"
+
+.INCLUDE "data/events/C34488.asm"
+
+.INCLUDE "data/events/C344A8.asm"
+
+.INCLUDE "data/events/C344DE.asm"
 
 .INCLUDE "data/events/scripts/547.asm"
+
+.INCLUDE "data/events/tasks/C34555.asm"
 
 .INCLUDE "data/events/scripts/550.asm"
 
@@ -610,11 +632,11 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/563.asm"
 
-.INCLUDE "data/events/C34964.asm"
+.INCLUDE "data/events/tasks/C34964.asm"
 
 .INCLUDE "data/events/scripts/562.asm"
 
-.INCLUDE "data/events/C34A61.asm"
+.INCLUDE "data/events/tasks/C34A61.asm"
 
 .INCLUDE "data/events/scripts/561.asm"
 
@@ -663,6 +685,8 @@ SPRITE_GROUP_PALETTES:
 .INCLUDE "data/events/scripts/582.asm"
 
 .INCLUDE "data/events/scripts/583.asm"
+
+.INCLUDE "data/events/tasks/C34E66.asm"
 
 .INCLUDE "data/events/C34E73.asm"
 
@@ -792,7 +816,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/844.asm"
 
-.INCLUDE "data/events/C36834.asm"
+.INCLUDE "data/events/scripts/845+846+847+848+849_common.asm"
 
 .INCLUDE "data/events/scripts/845.asm"
 
@@ -878,7 +902,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/606.asm"
 
-.INCLUDE "data/events/C36E41.asm"
+.INCLUDE "data/events/tasks/C36E41.asm"
 
 .INCLUDE "data/events/scripts/607.asm"
 
@@ -925,6 +949,8 @@ SPRITE_GROUP_PALETTES:
 .INCLUDE "data/events/scripts/628.asm"
 
 .INCLUDE "data/events/scripts/629.asm"
+
+.INCLUDE "data/events/C373A8.asm"
 
 .INCLUDE "data/events/scripts/630.asm"
 
@@ -1016,6 +1042,10 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/670.asm"
 
+.INCLUDE "data/events/tasks/C37CD8.asm"
+
+.INCLUDE "data/events/tasks/C37CEA.asm"
+
 .INCLUDE "data/events/scripts/671.asm"
 
 .INCLUDE "data/events/scripts/672.asm"
@@ -1024,7 +1054,15 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/674.asm"
 
+.INCLUDE "data/events/C37E50.asm"
+
+.INCLUDE "data/events/C37E66.asm"
+
+.INCLUDE "data/events/tasks/C37EAE.asm"
+
 .INCLUDE "data/events/scripts/675.asm"
+
+.INCLUDE "data/events/tasks/C37F1F.asm"
 
 .INCLUDE "data/events/scripts/676.asm"
 
@@ -1086,6 +1124,8 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/700.asm"
 
+.INCLUDE "data/events/tasks/C385D7.asm"
+
 .INCLUDE "data/events/scripts/701.asm"
 
 .INCLUDE "data/events/scripts/702.asm"
@@ -1098,7 +1138,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/706.asm"
 
-.INCLUDE "data/events/scripts/705+706_common.asm"
+.INCLUDE "data/events/tasks/C38751.asm"
 
 .INCLUDE "data/events/scripts/707.asm"
 
@@ -1118,9 +1158,9 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/714.asm"
 
-.INCLUDE "data/events/C38978.asm"
+.INCLUDE "data/events/tasks/C38978.asm"
 
-.INCLUDE "data/events/C3899E.asm"
+.INCLUDE "data/events/tasks/C3899E.asm"
 
 .INCLUDE "data/events/scripts/715.asm"
 
@@ -1131,6 +1171,8 @@ SPRITE_GROUP_PALETTES:
 .INCLUDE "data/events/scripts/718.asm"
 
 .INCLUDE "data/events/scripts/719.asm"
+
+.INCLUDE "data/events/tasks/C38B29.asm"
 
 .INCLUDE "data/events/scripts/720.asm"
 
@@ -1180,7 +1222,11 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/742.asm"
 
+.INCLUDE "data/events/tasks/C38F86.asm"
+
 .INCLUDE "data/events/scripts/743.asm"
+
+.INCLUDE "data/events/tasks/C38FCE.asm"
 
 .INCLUDE "data/events/scripts/744.asm"
 
@@ -1292,6 +1338,8 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/893.asm"
 
+.INCLUDE "data/events/tasks/C39ABB.asm"
+
 .INCLUDE "data/events/C39AC7.asm"
 
 .INCLUDE "data/events/scripts/765.asm"
@@ -1354,7 +1402,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/002.asm"
 
-.INCLUDE "data/events/C3A07F.asm"
+.INCLUDE "data/events/null2.asm"
 
 .INCLUDE "data/events/scripts/003.asm"
 
@@ -1462,9 +1510,13 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/023.asm"
 
+.INCLUDE "data/events/tasks/C3A6B1.asm"
+
 .INCLUDE "data/events/scripts/024.asm"
 
 .INCLUDE "data/events/scripts/025.asm"
+
+.INCLUDE "data/events/tasks/C3A76D.asm"
 
 .INCLUDE "data/events/scripts/026.asm"
 
@@ -1544,6 +1596,8 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/038.asm"
 
+.INCLUDE "data/events/tasks/C3AE68.asm"
+
 .INCLUDE "data/events/scripts/039.asm"
 
 .INCLUDE "data/events/scripts/040.asm"
@@ -1568,9 +1622,11 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/051.asm"
 
-.INCLUDE "data/events/C3B0B6.asm"
+.INCLUDE "data/events/tasks/C3B0B6.asm"
 
 .INCLUDE "data/events/scripts/050.asm"
+
+.INCLUDE "data/events/tasks/C3B135.asm"
 
 .INCLUDE "data/events/scripts/054.asm"
 
@@ -1726,7 +1782,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/119.asm"
 
-.INCLUDE "data/events/scripts/115+116+117+118+119_common.asm"
+.INCLUDE "data/events/tasks/C3C0E4.asm"
 
 .INCLUDE "data/events/scripts/468.asm"
 
@@ -1750,7 +1806,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/C3C20F.asm"
 
-.INCLUDE "data/events/C3C227.asm"
+.INCLUDE "data/events/tasks/C3C227.asm"
 
 .INCLUDE "data/events/scripts/120.asm"
 
@@ -1767,6 +1823,8 @@ SPRITE_GROUP_PALETTES:
 .INCLUDE "data/events/scripts/125.asm"
 
 .INCLUDE "data/events/scripts/126.asm"
+
+.INCLUDE "data/events/C3C2EF.asm"
 
 .INCLUDE "data/events/scripts/127.asm"
 
@@ -1818,9 +1876,9 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/C3C81A.asm"
 
-.INCLUDE "data/events/C3C824.asm"
+.INCLUDE "data/events/tasks/C3C824.asm"
 
-.INCLUDE "data/events/C3C871.asm"
+.INCLUDE "data/events/tasks/C3C871.asm"
 
 .INCLUDE "data/events/scripts/147.asm"
 
@@ -1860,17 +1918,17 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/C3CC5C.asm"
 
-.INCLUDE "data/events/C3CC94.asm"
+.INCLUDE "data/events/tasks/C3CC94.asm"
 
-.INCLUDE "data/events/C3CCA8.asm"
+.INCLUDE "data/events/tasks/C3CCA8.asm"
 
 .INCLUDE "data/events/scripts/161.asm"
 
 .INCLUDE "data/events/scripts/164.asm"
 
-.INCLUDE "data/events/C3CEA2.asm"
+.INCLUDE "data/events/tasks/C3CEA2.asm"
 
-.INCLUDE "data/events/C3CEB9.asm"
+.INCLUDE "data/events/tasks/C3CEB9.asm"
 
 .INCLUDE "data/events/scripts/163.asm"
 
@@ -1964,8 +2022,6 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/210.asm"
 
-.INCLUDE "data/events/C3D913.asm"
-
 .INCLUDE "data/events/scripts/211.asm"
 
 .INCLUDE "data/events/scripts/220.asm"
@@ -2016,15 +2072,19 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/032.asm"
 
+.INCLUDE "data/events/tasks/magic_butterfly_1.asm"
+
+.INCLUDE "data/events/tasks/magic_butterfly_2.asm"
+
+.INCLUDE "data/events/tasks/butterfly_touch.asm"
+
 .INCLUDE "data/events/scripts/034.asm"
 
 .INCLUDE "data/events/scripts/033.asm"
 
 .INCLUDE "data/events/C3DF90.asm"
 
-.INCLUDE "data/events/C3DFB5.asm"
-
-.INCLUDE "data/events/C3DFD4.asm"
+.INCLUDE "data/events/tasks/C3DFB5.asm"
 
 .INCLUDE "data/map/legal_delivery_area_types.asm"
 
