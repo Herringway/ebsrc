@@ -1,0 +1,34 @@
+PRAYER_LIST:
+	.BYTE 0
+
+	.BYTE 0
+
+	.BYTE 0
+
+	.BYTE 0
+
+	.BYTE 0
+
+	.BYTE 0
+
+	.BYTE 0
+
+	.BYTE 0
+
+	.BYTE 0
+
+	.BYTE 0
+
+	.BYTE 0
+
+	.BYTE 0
+
+	.BYTE 0
+
+	.BYTE 0
+
+	.BYTE 0
+
+	.BYTE 0
+
+

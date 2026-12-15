@@ -1,0 +1,1 @@
+.GLOBAL MSG_PAST_POKEY: far

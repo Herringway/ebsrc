@@ -1,0 +1,40 @@
+name: build
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        include:
+          - { buildtarget: earthbound, artifact: earthbound.sfc, hash: "234da3701c695c05d07da3c43dcde336" }
+          - { buildtarget: proto19950327, artifact: earthbound-1995-03-27.sfc, hash: "eb13a710eb76713f8d3177752e13abc7" }
+          - { buildtarget: mother2, artifact: mother2.sfc, hash: "a70d8d25b5a1057d3923f05f8bbec431" }
+    steps:
+    - uses: actions/checkout@v7
+    - name: 'Install Dependencies'
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y cc65
+    - name: 'Test' # move placeholders, build placeholdery rom
+      env:
+        hash: ${{ matrix.hash }}
+        artifact: ${{ matrix.artifact }}
+        buildtarget: ${{ matrix.buildtarget }}
+      run: |
+        mv build_placeholders build
+        touch build/main.spc700.bin
+        make -j 4 "$buildtarget"
+        echo "Got $(md5sum build/$artifact | cut -f 1 -d ' '), expected $hash"
+        test "$hash" = "$(md5sum build/$artifact | cut -f 1 -d ' ')"
+    - uses: actions/upload-artifact@v7
+      with:
+        name: symbols
+        path: |
+          build/**/*.lst
+          build/*.sym
