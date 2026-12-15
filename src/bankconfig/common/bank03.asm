@@ -704,6 +704,8 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/541.asm"
 
+.INCLUDE "data/events/tasks/C3504A.asm"
+
 .INCLUDE "data/events/scripts/542.asm"
 
 .INCLUDE "data/events/scripts/543.asm"
