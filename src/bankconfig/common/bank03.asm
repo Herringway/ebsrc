@@ -580,9 +580,9 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/533.asm"
 
-.INCLUDE "data/events/C34392.asm"
+.INCLUDE "data/events/scripts/532+533_common.asm"
 
-.INCLUDE "data/events/C343AE.asm"
+.INCLUDE "data/events/tasks/C343AE.asm"
 
 .INCLUDE "data/events/C343DB.asm"
 
@@ -868,7 +868,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/591.asm"
 
-.INCLUDE "data/events/C36BEA.asm"
+.INCLUDE "data/events/null.asm"
 
 .INCLUDE "data/events/scripts/592.asm"
 
