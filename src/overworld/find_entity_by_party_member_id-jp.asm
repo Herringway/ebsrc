@@ -13,7 +13,7 @@ FIND_ENTITY_BY_PARTY_MEMBER_ID:
 	AND #$00FF
 	CMP #$00FF
 	BNE @UNKNOWN0
-	LDA GAME_STATE+game_state::current_party_members
+	LDA GAME_STATE+game_state::first_party_member_entity
 	BRA @UNKNOWN4
 @UNKNOWN0:
 	LDA #0
