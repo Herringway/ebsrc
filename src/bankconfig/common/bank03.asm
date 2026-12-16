@@ -1536,19 +1536,19 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/C3AA2B.asm"
 
-.INCLUDE "data/events/C3AA38.asm"
+.INCLUDE "data/events/actionscript_anim8.asm"
 
-.INCLUDE "data/events/C3AA46.asm"
+.INCLUDE "data/events/actionscript_anim24.asm"
 
-.INCLUDE "data/events/C3AA5A.asm"
+.INCLUDE "data/events/actionscript_anim12.asm"
 
-.INCLUDE "data/events/C3AA6E.asm"
+.INCLUDE "data/events/actionscript_anim9.asm"
 
-.INCLUDE "data/events/C3AA82.asm"
+.INCLUDE "data/events/actionscript_anim6.asm"
 
-.INCLUDE "data/events/C3AA96.asm"
+.INCLUDE "data/events/actionscript_anim2.asm"
 
-.INCLUDE "data/events/C3AAAA.asm"
+.INCLUDE "data/events/actionscript_anim_var4.asm"
 
 .INCLUDE "data/events/C3AAB8.asm"
 
