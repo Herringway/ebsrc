@@ -259,7 +259,7 @@ UPDATE_PARTY:
 	CMP @PARTY_COUNT
 	BCC @UNKNOWN14
 	LDA GAME_STATE +game_state::party_entities
-	STA GAME_STATE+game_state::current_party_members
+	STA GAME_STATE+game_state::first_party_member_entity
 	JSL UPDATE_PARTY_NPCS
 	JSL UPDATE_MUSHROOMIZED_WALKING
 	JSL LOAD_TEXT_PALETTE
