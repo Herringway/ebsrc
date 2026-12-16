@@ -64,7 +64,7 @@ UNKNOWN_C03A24:
 	BCC @UNKNOWN2
 @UNKNOWN4:
 	STZ UNREAD_7E5D7E
-	LDA GAME_STATE + game_state::first_party_member_entity
+	LDA GAME_STATE + game_state::special_game_state
 	ASL
 	STA FOOTSTEP_SOUND_ID
 	STZ FOOTSTEP_SOUND_ID_OVERRIDE
