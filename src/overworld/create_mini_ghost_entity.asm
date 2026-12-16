@@ -5,7 +5,7 @@ CREATE_MINI_GHOST_ENTITY:
 	STACK_RESERVE_INT16
 	STACK_RESERVE_INT16
 	END_STACK_VARS
-	LDA GAME_STATE+game_state::current_party_members
+	LDA GAME_STATE+game_state::first_party_member_entity
 	ASL
 	TAX
 	LDA ENTITY_TICK_CALLBACK_HIGH,X

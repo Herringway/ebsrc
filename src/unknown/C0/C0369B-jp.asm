@@ -246,7 +246,7 @@ UNKNOWN_C0369B:
 	STA @VIRTUAL04
 	LDA PLAYER_POSITION_BUFFER + player_position_buffer_entry::y_coord,X
 	STA @VIRTUAL02
-	LDA GAME_STATE + game_state::first_party_member_entity
+	LDA GAME_STATE + game_state::special_game_state
 	CMP #3
 	BEQ @UNKNOWN16
 	LDA @LOCAL02
@@ -296,7 +296,7 @@ UNKNOWN_C0369B:
 	SEC
 	SBC BG1_Y_POS
 	STA ENTITY_SCREEN_Y_TABLE,X
-	LDY #.LOWORD(GAME_STATE) + game_state::current_party_members
+	LDY #.LOWORD(GAME_STATE) + game_state::first_party_member_entity
 	STY @LOCAL05
 	LDA GAME_STATE + game_state::party_member_index
 	AND #$00FF

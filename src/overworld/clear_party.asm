@@ -16,7 +16,7 @@ CLEAR_PARTY:
 	STZ GAME_STATE+game_state::party_status
 	REP #PROC_FLAGS::ACCUM8
 	LDA #PARTY_LEADER_ENTITY_INDEX
-	STA GAME_STATE+game_state::current_party_members
+	STA GAME_STATE+game_state::first_party_member_entity
 	LDA #0
 	STA @LOCAL00
 	BRA @UNKNOWN1
