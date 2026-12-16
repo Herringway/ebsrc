@@ -922,7 +922,7 @@
 
 .INCLUDE "overworld/actionscript/get_movement_speed.asm"
 
-.INCLUDE "unknown/C0/C0A697.asm"
+.INCLUDE "unused/C0A697.asm"
 
 .INCLUDE "overworld/actionscript/sleep_until_cardinal_pixels_moved.asm"
 
@@ -1052,7 +1052,7 @@
 
 .INCLUDE "data/events/scripts/786.asm"
 
-.INCLUDE "unknown/C0/C0AD9F.asm"
+.INCLUDE "battle/backgrounds/scroll_bg3.asm"
 
 .INCLUDE "battle/backgrounds/do_battlebg_dma.asm"
 
