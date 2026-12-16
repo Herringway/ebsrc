@@ -57,7 +57,7 @@ PARTY_MEMBER_TICK:
 	TAX
 	LDA @LOCAL05
 	JSL DO_PARTY_MOVEMENT_FRAME
-	LDA GAME_STATE + game_state::special_game_state
+	LDA GAME_STATE + game_state::leader_has_moved
 	BNE @UNKNOWN4
 	LDX @VIRTUAL02
 	LDA __BSS_START__,X
@@ -113,7 +113,7 @@ PARTY_MEMBER_TICK:
 	STA @LOCAL02
 	BRA @UNKNOWN11
 @UNKNOWN9:
-	LDA GAME_STATE + game_state::first_party_member_entity
+	LDA GAME_STATE + game_state::special_game_state
 	CMP #3
 	BNE @UNKNOWN10
 	LDA #8

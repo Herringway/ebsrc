@@ -21,7 +21,7 @@ GET_ON_BICYCLE:
 	LDA #24
 	JSL DELETE_OVERWORLD_ENTITY
 	LDA #6
-	STA GAME_STATE + game_state::first_party_member_entity
+	STA GAME_STATE + game_state::special_game_state
 	LDA #WALKING_STYLE::BICYCLE
 	STA GAME_STATE+game_state::walking_style
 	STZ PARTY_CHARACTERS+char_struct::position_index
@@ -50,7 +50,7 @@ GET_ON_BICYCLE:
 	LDA #0
 	JSL SET_AUTO_SECTOR_MUSIC_CHANGES
 	LDA #1
-	STA GAME_STATE + game_state::special_game_state
+	STA GAME_STATE + game_state::leader_has_moved
 	STA MOVEMENT_NOT_NORMAL
 	LDA #2
 	STA INPUT_DISABLE_FRAME_COUNTER
