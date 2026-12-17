@@ -146,7 +146,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/283.asm"
 
-.INCLUDE "data/events/scripts/279+280+281+282+283_common.asm.asm"
+.INCLUDE "data/events/scripts/279+280+281+282+283_common.asm"
 
 .INCLUDE "data/events/actionscript_cultist_circle.asm"
 
