@@ -308,7 +308,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/369.asm"
 
-.INCLUDE "data/events/C31DF4.asm"
+.INCLUDE "data/events/unused/C31DF4.asm"
 
 .INCLUDE "data/events/tasks/fade_out.asm"
 
@@ -508,7 +508,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/452.asm"
 
-.INCLUDE "data/events/C33BFB.asm"
+.INCLUDE "data/events/unused/C33BFB.asm"
 
 .INCLUDE "data/events/C33C1D.asm"
 
