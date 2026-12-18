@@ -866,7 +866,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/590.asm"
 
-.INCLUDE "data/events/C36BB4.asm"
+.INCLUDE "data/events/tasks/unused/C36BB4.asm"
 
 .INCLUDE "data/events/scripts/591.asm"
 
@@ -952,7 +952,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/629.asm"
 
-.INCLUDE "data/events/C373A8.asm"
+.INCLUDE "data/events/tasks/unused/C373A8.asm"
 
 .INCLUDE "data/events/scripts/630.asm"
 
