@@ -1874,9 +1874,9 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/165.asm"
 
-.INCLUDE "data/events/C3C810.asm"
+.INCLUDE "data/events/tasks/unused/C3C810.asm"
 
-.INCLUDE "data/events/C3C81A.asm"
+.INCLUDE "data/events/tasks/unused/C3C81A.asm"
 
 .INCLUDE "data/events/tasks/C3C824.asm"
 
