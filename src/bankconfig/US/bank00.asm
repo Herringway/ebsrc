@@ -1048,7 +1048,7 @@
 
 .INCLUDE "data/stereo_mono_data.asm"
 
-.INCLUDE "unknown/C0/C0AC3A.asm"
+.INCLUDE "audio/set_static.asm"
 
 .INCLUDE "unknown/C0/C0AC43.asm"
 
@@ -1222,7 +1222,7 @@
 
 .INCLUDE "unknown/C0/C0D98F.asm"
 
-.INCLUDE "unknown/C0/C0DA31.asm"
+.INCLUDE "overworld/actionscript/draw_entities_alt.asm"
 
 .INCLUDE "overworld/actionscript/draw_entities.asm"
 
