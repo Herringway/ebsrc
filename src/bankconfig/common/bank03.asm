@@ -308,7 +308,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/369.asm"
 
-.INCLUDE "data/events/C31DF4.asm"
+.INCLUDE "data/events/unused/C31DF4.asm"
 
 .INCLUDE "data/events/tasks/fade_out.asm"
 
@@ -508,7 +508,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/452.asm"
 
-.INCLUDE "data/events/C33BFB.asm"
+.INCLUDE "data/events/unused/C33BFB.asm"
 
 .INCLUDE "data/events/C33C1D.asm"
 
@@ -866,7 +866,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/590.asm"
 
-.INCLUDE "data/events/C36BB4.asm"
+.INCLUDE "data/events/tasks/unused/C36BB4.asm"
 
 .INCLUDE "data/events/scripts/591.asm"
 
@@ -952,7 +952,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/629.asm"
 
-.INCLUDE "data/events/C373A8.asm"
+.INCLUDE "data/events/tasks/unused/C373A8.asm"
 
 .INCLUDE "data/events/scripts/630.asm"
 
@@ -1874,9 +1874,9 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/165.asm"
 
-.INCLUDE "data/events/C3C810.asm"
+.INCLUDE "data/events/tasks/unused/C3C810.asm"
 
-.INCLUDE "data/events/C3C81A.asm"
+.INCLUDE "data/events/tasks/unused/C3C81A.asm"
 
 .INCLUDE "data/events/tasks/C3C824.asm"
 
