@@ -1106,7 +1106,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/C3835D.asm"
 
-.INCLUDE "data/events/ACTIONSCRIPT_SLOTBRO_DETERMINE_ROTATIONS.asm"
+.INCLUDE "data/events/slotbro_determine_rotations.asm"
 
 .INCLUDE "data/events/scripts/693.asm"
 
