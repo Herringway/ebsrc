@@ -1404,8 +1404,6 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/002.asm"
 
-.INCLUDE "data/events/null2.asm"
-
 .INCLUDE "data/events/scripts/003.asm"
 
 .IF .DEFINED(USA)
