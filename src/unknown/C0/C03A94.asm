@@ -43,7 +43,7 @@ UNKNOWN_C03A94:
 	JSL LOAD_SECTOR_ATTRS
 	AND #$0007
 	STA @LOCAL07
-	STA GAME_STATE+game_state::first_party_member_entity
+	STA GAME_STATE+game_state::special_game_state
 	ASL
 	STA FOOTSTEP_SOUND_ID
 	STZ FOOTSTEP_SOUND_ID_OVERRIDE
@@ -112,7 +112,7 @@ UNKNOWN_C03A94:
 	JSL DELETE_OVERWORLD_ENTITY
 	LDA @VIRTUAL02
 	STA MOVING_PARTY_MEMBER_ENTITY_ID
-	LDA GAME_STATE+game_state::first_party_member_entity
+	LDA GAME_STATE+game_state::special_game_state
 	CMP #3
 	BEQ @UNKNOWN6
 	LDA @LOCAL05
@@ -199,7 +199,7 @@ UNKNOWN_C03A94:
 	STZ PENDING_INTERACTIONS
 	LDA #4
 	STA @LOCAL00
-	LDY GAME_STATE+game_state::current_party_members
+	LDY GAME_STATE+game_state::first_party_member_entity
 	LDX GAME_STATE+game_state::leader_y_coord
 	LDA GAME_STATE+game_state::leader_x_coord
 	JSL CHECK_MOVEMENT_MAP_COLLISION
