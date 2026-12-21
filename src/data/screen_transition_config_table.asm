@@ -228,7 +228,7 @@ SCREEN_TRANSITION_CONFIG_TABLE:
 	.BYTE $26 ;Direction
 	.BYTE $00
 	.BYTE $0C ;Slide speed
-	.BYTE SE0C_REGI ;Sound effect to play at beginning
+	.BYTE SFX::SE0C_REGI ;Sound effect to play at beginning
 	.BYTE $14 ;Secondary duration
 	.BYTE $00 ;Secondary animation ID
 	.BYTE $00 ;Secondary animation flags
@@ -241,7 +241,7 @@ SCREEN_TRANSITION_CONFIG_TABLE:
 	.BYTE $07 ;Direction
 	.BYTE $00
 	.BYTE $0C ;Slide speed
-	.BYTE SE0C_REGI ;Sound effect to play at beginning
+	.BYTE SFX::SE0C_REGI ;Sound effect to play at beginning
 	.BYTE $14 ;Secondary duration
 	.BYTE $00 ;Secondary animation ID
 	.BYTE $00 ;Secondary animation flags
@@ -254,7 +254,7 @@ SCREEN_TRANSITION_CONFIG_TABLE:
 	.BYTE $3B ;Direction
 	.BYTE $00
 	.BYTE $0C ;Slide speed
-	.BYTE SE0C_REGI ;Sound effect to play at beginning
+	.BYTE SFX::SE0C_REGI ;Sound effect to play at beginning
 	.BYTE $14 ;Secondary duration
 	.BYTE $00 ;Secondary animation ID
 	.BYTE $00 ;Secondary animation flags
@@ -267,7 +267,7 @@ SCREEN_TRANSITION_CONFIG_TABLE:
 	.BYTE $3D ;Direction
 	.BYTE $00
 	.BYTE $0C ;Slide speed
-	.BYTE SE0C_REGI ;Sound effect to play at beginning
+	.BYTE SFX::SE0C_REGI ;Sound effect to play at beginning
 	.BYTE $14 ;Secondary duration
 	.BYTE $00 ;Secondary animation ID
 	.BYTE $00 ;Secondary animation flags
@@ -280,7 +280,7 @@ SCREEN_TRANSITION_CONFIG_TABLE:
 	.BYTE $3D ;Direction
 	.BYTE $00
 	.BYTE $0C ;Slide speed
-	.BYTE SE0C_REGI ;Sound effect to play at beginning
+	.BYTE SFX::SE0C_REGI ;Sound effect to play at beginning
 	.BYTE $14 ;Secondary duration
 	.BYTE $00 ;Secondary animation ID
 	.BYTE $00 ;Secondary animation flags
@@ -293,7 +293,7 @@ SCREEN_TRANSITION_CONFIG_TABLE:
 	.BYTE $07 ;Direction
 	.BYTE $00
 	.BYTE $0C ;Slide speed
-	.BYTE SE0C_REGI ;Sound effect to play at beginning
+	.BYTE SFX::SE0C_REGI ;Sound effect to play at beginning
 	.BYTE $14 ;Secondary duration
 	.BYTE $00 ;Secondary animation ID
 	.BYTE $00 ;Secondary animation flags
@@ -306,7 +306,7 @@ SCREEN_TRANSITION_CONFIG_TABLE:
 	.BYTE $05 ;Direction
 	.BYTE $00
 	.BYTE $0C ;Slide speed
-	.BYTE SE0C_REGI ;Sound effect to play at beginning
+	.BYTE SFX::SE0C_REGI ;Sound effect to play at beginning
 	.BYTE $14 ;Secondary duration
 	.BYTE $00 ;Secondary animation ID
 	.BYTE $00 ;Secondary animation flags
@@ -319,7 +319,7 @@ SCREEN_TRANSITION_CONFIG_TABLE:
 	.BYTE $30 ;Direction
 	.BYTE $00
 	.BYTE $0C ;Slide speed
-	.BYTE SE0C_REGI ;Sound effect to play at beginning
+	.BYTE SFX::SE0C_REGI ;Sound effect to play at beginning
 	.BYTE $14 ;Secondary duration
 	.BYTE $00 ;Secondary animation ID
 	.BYTE $00 ;Secondary animation flags
@@ -332,7 +332,7 @@ SCREEN_TRANSITION_CONFIG_TABLE:
 	.BYTE $16 ;Direction
 	.BYTE $00
 	.BYTE $0C ;Slide speed
-	.BYTE SE0C_REGI ;Sound effect to play at beginning
+	.BYTE SFX::SE0C_REGI ;Sound effect to play at beginning
 	.BYTE $14 ;Secondary duration
 	.BYTE $00 ;Secondary animation ID
 	.BYTE $00 ;Secondary animation flags
@@ -345,7 +345,7 @@ SCREEN_TRANSITION_CONFIG_TABLE:
 	.BYTE $26 ;Direction
 	.BYTE $00
 	.BYTE $0C ;Slide speed
-	.BYTE SE0C_REGI ;Sound effect to play at beginning
+	.BYTE SFX::SE0C_REGI ;Sound effect to play at beginning
 	.BYTE $14 ;Secondary duration
 	.BYTE $00 ;Secondary animation ID
 	.BYTE $00 ;Secondary animation flags
@@ -358,7 +358,7 @@ SCREEN_TRANSITION_CONFIG_TABLE:
 	.BYTE $1B ;Direction
 	.BYTE $00
 	.BYTE $0C ;Slide speed
-	.BYTE SE0C_REGI ;Sound effect to play at beginning
+	.BYTE SFX::SE0C_REGI ;Sound effect to play at beginning
 	.BYTE $14 ;Secondary duration
 	.BYTE $00 ;Secondary animation ID
 	.BYTE $00 ;Secondary animation flags
@@ -371,7 +371,7 @@ SCREEN_TRANSITION_CONFIG_TABLE:
 	.BYTE $00 ;Direction
 	.BYTE $00
 	.BYTE $00 ;Slide speed
-	.BYTE SE0C_REGI ;Sound effect to play at beginning
+	.BYTE SFX::SE0C_REGI ;Sound effect to play at beginning
 	.BYTE $14 ;Secondary duration
 	.BYTE $00 ;Secondary animation ID
 	.BYTE $00 ;Secondary animation flags
