@@ -27,7 +27,7 @@ WRITE_PARTY_LEADER_STATE_TO_POSITION_BUFFER:
 	LDA __BSS_START__,X
 	LDX @VIRTUAL02
 	STA a:player_position_buffer_entry::y_coord,X
-	LDY GAME_STATE+game_state::current_party_members
+	LDY GAME_STATE+game_state::first_party_member_entity
 	LDX @LOCAL01
 	LDA __BSS_START__,X
 	TAX
