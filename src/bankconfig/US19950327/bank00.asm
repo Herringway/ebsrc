@@ -828,7 +828,7 @@
 
 .INCLUDE "overworld/actionscript/fade_out.asm"
 
-.INCLUDE "unknown/C0/C09FAE.asm"
+.INCLUDE "overworld/update_entity_position_2d.asm"
 
 .INCLUDE "overworld/update_entity_position_3d.asm"
 
