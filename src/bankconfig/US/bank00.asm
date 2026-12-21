@@ -148,9 +148,9 @@
 
 .INCLUDE "overworld/update_party.asm"
 
-.INCLUDE "misc/increment_party_member_indices.asm"
+.INCLUDE "unknown/C0/C0369B.asm"
 
-.INCLUDE "misc/decrement_party_member_indices.asm"
+.INCLUDE "unknown/C0/C03903.asm"
 
 .INCLUDE "overworld/set_follower_entity_to_leader_position.asm"
 
@@ -1036,7 +1036,7 @@
 
 .INCLUDE "audio/wait_for_spc700.asm"
 
-.INCLUDE "audio/set_apuio0.asm"
+.INCLUDE "audio/write_apuio0.asm"
 
 .INCLUDE "audio/stop_music.asm"
 
@@ -1044,11 +1044,11 @@
 
 .INCLUDE "audio/music_effect.asm"
 
-.INCLUDE "audio/get_apuio0.asm"
+.INCLUDE "audio/read_apuio0.asm"
 
 .INCLUDE "data/stereo_mono_data.asm"
 
-.INCLUDE "audio/set_static.asm"
+.INCLUDE "audio/write_apuio2.asm"
 
 .INCLUDE "unknown/C0/C0AC43.asm"
 
