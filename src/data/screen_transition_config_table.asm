@@ -63,7 +63,7 @@ SCREEN_TRANSITION_CONFIG_TABLE:
 	.BYTE $14 ;Secondary duration
 	.BYTE $00 ;Secondary animation ID
 	.BYTE $00 ;Secondary animation flags
-	.BYTE SFX::DOOR_CLOSE ;Sound effect to play at end
+	.BYTE SFX::SE_se09_door_out ;Sound effect to play at end
 
 	.BYTE $1E ;Duration
 	.BYTE $00 ;Animation ID
@@ -98,11 +98,11 @@ SCREEN_TRANSITION_CONFIG_TABLE:
 	.BYTE $00 ;Direction
 	.BYTE $00
 	.BYTE $00 ;Slide speed
-	.BYTE SFX::DOOR_OPEN ;Sound effect to play at beginning
+	.BYTE SFX::SE_se08_door_in ;Sound effect to play at beginning
 	.BYTE $14 ;Secondary duration
 	.BYTE $00 ;Secondary animation ID
 	.BYTE $00 ;Secondary animation flags
-	.BYTE SFX::DOOR_CLOSE ;Sound effect to play at end
+	.BYTE SFX::SE_se09_door_out ;Sound effect to play at end
 
 	.BYTE $14 ;Duration
 	.BYTE $00 ;Animation ID
@@ -111,11 +111,11 @@ SCREEN_TRANSITION_CONFIG_TABLE:
 	.BYTE $00 ;Direction
 	.BYTE $00
 	.BYTE $00 ;Slide speed
-	.BYTE SFX::DOOR_OPEN ;Sound effect to play at beginning
+	.BYTE SFX::SE_se08_door_in ;Sound effect to play at beginning
 	.BYTE $3C ;Secondary duration
 	.BYTE $00 ;Secondary animation ID
 	.BYTE $00 ;Secondary animation flags
-	.BYTE SFX::DOOR_CLOSE ;Sound effect to play at end
+	.BYTE SFX::SE_se09_door_out ;Sound effect to play at end
 
 	.BYTE $14 ;Duration
 	.BYTE $00 ;Animation ID
@@ -124,11 +124,11 @@ SCREEN_TRANSITION_CONFIG_TABLE:
 	.BYTE $00 ;Direction
 	.BYTE $00
 	.BYTE $00 ;Slide speed
-	.BYTE SFX::DOOR_OPEN ;Sound effect to play at beginning
+	.BYTE SFX::SE_se08_door_in ;Sound effect to play at beginning
 	.BYTE $3C ;Secondary duration
 	.BYTE $00 ;Secondary animation ID
 	.BYTE $00 ;Secondary animation flags
-	.BYTE SFX::DOOR_CLOSE ;Sound effect to play at end
+	.BYTE SFX::SE_se09_door_out ;Sound effect to play at end
 
 	.BYTE $14 ;Duration
 	.BYTE $00 ;Animation ID
@@ -137,7 +137,7 @@ SCREEN_TRANSITION_CONFIG_TABLE:
 	.BYTE $00 ;Direction
 	.BYTE $00
 	.BYTE $00 ;Slide speed
-	.BYTE SFX::DOOR_OPEN ;Sound effect to play at beginning
+	.BYTE SFX::SE_se08_door_in ;Sound effect to play at beginning
 	.BYTE $14 ;Secondary duration
 	.BYTE $00 ;Secondary animation ID
 	.BYTE $00 ;Secondary animation flags
