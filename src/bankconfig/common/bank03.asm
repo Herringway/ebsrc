@@ -1676,7 +1676,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/072.asm"
 
-.INCLUDE "data/events/enter_vehicle.asm"
+.INCLUDE "data/events/actionscript_enter_vehicle.asm"
 
 .INCLUDE "data/events/scripts/073.asm"
 
