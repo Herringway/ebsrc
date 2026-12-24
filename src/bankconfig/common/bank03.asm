@@ -42,7 +42,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/224.asm"
 
-.INCLUDE "data/events/C30295.asm"
+.INCLUDE "data/events/scripts/222+223+224_common.asm"
 
 .INCLUDE "data/events/scripts/225+226+227.asm"
 
@@ -282,6 +282,8 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/346.asm"
 
+.INCLUDE "data/events/tasks/C31BD9.asm"
+
 .INCLUDE "data/events/scripts/347.asm"
 
 .INCLUDE "data/events/scripts/348+349.asm"
@@ -289,6 +291,8 @@ SPRITE_GROUP_PALETTES:
 .INCLUDE "data/events/scripts/350.asm"
 
 .INCLUDE "data/events/scripts/351.asm"
+
+.INCLUDE "data/events/tasks/C31C90.asm"
 
 .INCLUDE "data/events/scripts/352.asm"
 
@@ -338,7 +342,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/368.asm"
 
-.INCLUDE "data/events/C32138.asm"
+.INCLUDE "data/events/dance_chaos_theater.asm"
 
 .INCLUDE "data/events/scripts/365.asm"
 
@@ -402,7 +406,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/396.asm"
 
-.INCLUDE "data/events/tasks/C32CD2.asm"
+.INCLUDE "data/events/tasks/spotlight.asm"
 
 .INCLUDE "data/events/scripts/399.asm"
 
@@ -460,13 +464,13 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/431+432+433+434.asm"
 
-.INCLUDE "data/events/C33399.asm"
+.INCLUDE "data/events/dance_facing_down.asm"
 
-.INCLUDE "data/events/C333AA.asm"
+.INCLUDE "data/events/dance_facing_up.asm"
 
-.INCLUDE "data/events/C333BB.asm"
+.INCLUDE "data/events/dance_facing_left.asm"
 
-.INCLUDE "data/events/C333CC.asm"
+.INCLUDE "data/events/dance_facing_right.asm"
 
 .INCLUDE "data/events/C333DD.asm"
 
@@ -498,7 +502,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/448.asm"
 
-.INCLUDE "data/events/tasks/C33B77.asm"
+.INCLUDE "data/events/tasks/rotate_photographer.asm"
 
 .INCLUDE "data/events/scripts/449.asm"
 
@@ -518,9 +522,11 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/466.asm"
 
-.INCLUDE "data/events/tasks/C33DBE.asm"
+.INCLUDE "data/events/tasks/speed_up.asm"
 
 .INCLUDE "data/events/scripts/479.asm"
+
+.INCLUDE "data/events/tasks/C33E30.asm"
 
 .INCLUDE "data/events/scripts/481.asm"
 
@@ -628,7 +634,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/556.asm"
 
-.INCLUDE "data/events/C348C4.asm"
+.INCLUDE "data/events/actionscript_return_from_past.asm"
 
 .INCLUDE "data/events/scripts/563.asm"
 
@@ -850,7 +856,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/C36A3E.asm"
 
-.INCLUDE "data/events/C36A41.asm"
+.INCLUDE "data/events/actionscript_car.asm"
 
 .INCLUDE "data/events/scripts/584.asm"
 
@@ -972,9 +978,9 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/637.asm"
 
-.INCLUDE "data/events/C37545.asm"
+.INCLUDE "data/events/actionscript_prayer_scene_turn_right_left.asm"
 
-.INCLUDE "data/events/C37559.asm"
+.INCLUDE "data/events/actionscript_prayer_scene_turn_left_right.asm"
 
 .INCLUDE "data/events/scripts/638.asm"
 
@@ -1056,15 +1062,15 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/674.asm"
 
-.INCLUDE "data/events/C37E50.asm"
+.INCLUDE "data/events/scripts/672+673+674_common.asm"
 
-.INCLUDE "data/events/C37E66.asm"
+.INCLUDE "data/events/actionscript_geyser.asm"
 
 .INCLUDE "data/events/tasks/C37EAE.asm"
 
 .INCLUDE "data/events/scripts/675.asm"
 
-.INCLUDE "data/events/tasks/C37F1F.asm"
+.INCLUDE "data/events/tasks/quake.asm"
 
 .INCLUDE "data/events/scripts/676.asm"
 
@@ -1104,9 +1110,9 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/692.asm"
 
-.INCLUDE "data/events/C3835D.asm"
+.INCLUDE "data/events/actionscript_slotbro_stop.asm"
 
-.INCLUDE "data/events/slotbro_determine_rotations.asm"
+.INCLUDE "data/events/actionscript_slotbro_determine_rotations.asm"
 
 .INCLUDE "data/events/scripts/693.asm"
 
@@ -1342,7 +1348,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/tasks/C39ABB.asm"
 
-.INCLUDE "data/events/C39AC7.asm"
+.INCLUDE "data/events/actionscript_photo_spot.asm"
 
 .INCLUDE "data/events/scripts/765.asm"
 
@@ -1440,7 +1446,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/tasks/set_walking_speed_extremely_fast_animation.asm"
 
-.INCLUDE "data/events/tasks/C3A1F3.asm"
+.INCLUDE "data/events/tasks/animate_d16f2.asm"
 
 .INCLUDE "data/events/scripts/035.asm"
 
@@ -1548,7 +1554,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/actionscript_anim_var4.asm"
 
-.INCLUDE "data/events/C3AAB8.asm"
+.INCLUDE "data/events/actionscript_anim16.asm"
 
 .INCLUDE "data/events/actionscript_set_walking_speed_slow.asm"
 
@@ -1560,7 +1566,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/actionscript_set_walking_speed_extremely_fast.asm"
 
-.INCLUDE "data/events/C3AB26.asm"
+.INCLUDE "data/events/actionscript_anim8_toggle.asm"
 
 .INCLUDE "data/events/actionscript_make_intangible.asm"
 
@@ -1668,7 +1674,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/072.asm"
 
-.INCLUDE "data/events/C3B70C.asm"
+.INCLUDE "data/events/actionscript_enter_vehicle.asm"
 
 .INCLUDE "data/events/scripts/073.asm"
 
@@ -1892,11 +1898,11 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/152.asm"
 
-.INCLUDE "data/events/C3C8FD.asm"
+.INCLUDE "data/events/unused/skywalker_script.asm"
 
-.INCLUDE "data/events/C3C90C.asm"
+.INCLUDE "data/events/actionscript_move_left_in_sky.asm"
 
-.INCLUDE "data/events/C3C94E.asm"
+.INCLUDE "data/events/actionscript_move_right_in_sky.asm"
 
 .INCLUDE "data/events/scripts/153.asm"
 
@@ -1926,7 +1932,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/164.asm"
 
-.INCLUDE "data/events/tasks/C3CEA2.asm"
+.INCLUDE "data/events/tasks/skywalker_electricity.asm"
 
 .INCLUDE "data/events/tasks/C3CEB9.asm"
 
