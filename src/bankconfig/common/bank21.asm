@@ -58,7 +58,7 @@ TEA_SEQUENCE_TEXT:
 
 .INCLUDE "data/photographer_cfg.asm"
 
-COMPRESSED_PALETTE_UNKNOWN:
+PHOTOGRAPH_MAP_PALETTES:
 	BINARY "unknown_palette.pal.lzhal"
 
 .IF .DEFINED(JPN)
@@ -123,7 +123,7 @@ GAS_STATION_PALETTE_2:
 	TITLE_SCREEN_ARRANGEMENT:
 		LOCALEBINARY "intro/title_screen.arr.lzhal"
 
-	UNKNOWN_E1C6E5:
+	TITLE_SCREEN_LETTER_TILES:
 		LOCALEBINARY "intro/title_screen_letters.gfx.lzhal"
 
 	UNKNOWN_E1C291:
@@ -146,13 +146,13 @@ NINTENDO_ITOI_PALETTE:
 	BINARY "intro/attract/nintendo_itoi.pal.lzhal"
 
 .IF .DEFINED(USA)
-	UNKNOWN_E1AE7C:
+	TITLE_SCREEN_LETTER_PALETTE:
 		LOCALEBINARY "E1AE7C.bin.lzhal"
 
-	UNKNOWN_E1AE83:
+	TITLE_SCREEN_LETTER_SHIMMER_PALETTE:
 		LOCALEBINARY "E1AE83.bin.lzhal"
 
-	UNKNOWN_E1AEFD:
+	TITLE_SCREEN_LETTER_GLOW_PALETTE:
 		LOCALEBINARY "E1AEFD.bin.lzhal"
 
 	TITLE_SCREEN_ARRANGEMENT:
@@ -161,7 +161,7 @@ NINTENDO_ITOI_PALETTE:
 	TITLE_SCREEN_GRAPHICS:
 		LOCALEBINARY "intro/title_screen.gfx.lzhal"
 
-	UNKNOWN_E1C6E5:
+	TITLE_SCREEN_LETTER_TILES:
 		LOCALEBINARY "intro/title_screen_letters.gfx.lzhal"
 
 	TITLE_SCREEN_PALETTE:
@@ -172,31 +172,31 @@ NINTENDO_ITOI_PALETTE:
 
 .INCLUDE "data/title_screen_letter_spritemap_pointers.asm"
 
-UNKNOWN_E1CFAF:
+GAME_OVER_TILES:
 	BINARY "E1CFAF.gfx.lzhal"
 
-UNKNOWN_E1D4F4:
+GAME_OVER_PALETTE:
 	BINARY "E1D4F4.pal.lzhal"
 
-UNKNOWN_E1D5E8:
+GAME_OVER_TILEMAP:
 	BINARY "E1D5E8.arr.lzhal"
 
 .IF .DEFINED(JPN)
-	CAST_NAMES_GFX:
+	CAST_NAMES_GRAPHICS:
 		LOCALEBINARY "ending/cast_names.gfx.lzhal"
 
 	.INCLUDE "data/cast_text_palette.asm"
 .ELSE
-	UNKNOWN_E1D6E1:
+	SPECIAL_CAST_NAMES_GRAPHICS:
 		LOCALEBINARY "E1D6E1.gfx.lzhal"
 
 	.INCLUDE "data/cast_text_palette.asm"
 
-	CAST_NAMES_GFX:
+	CAST_NAMES_GRAPHICS:
 		LOCALEBINARY "ending/cast_names.gfx.lzhal"
 .ENDIF
 
-UNKNOWN_E1E4E6:
+CAST_EXTRA_PALETTES:
 	LOCALEBINARY "ending/cast_names.pal.lzhal"
 
 STAFF_CREDITS_FONT_GRAPHICS:
@@ -205,7 +205,9 @@ STAFF_CREDITS_FONT_GRAPHICS:
 STAFF_CREDITS_FONT_PALETTE:
 	BINARY "ending/credits_font.pal"
 
-.INCLUDE "data/unknown/E1E924.asm"
+.INCLUDE "data/unused/E1E924.asm"
+
+.INCLUDE "data/credits_photograph_border_palette.asm"
 
 .INCLUDE "data/credits_photograph_border_tilemap.asm"
 
@@ -216,12 +218,12 @@ TOWN_MAP_ICON_PALETTE:
 	BINARY "town_maps/icon.pal"
 
 .IF .DEFINED(JPN)
-	.INCLUDE "data/unknown/E1F203-jp.asm"
+	.INCLUDE "data/map/town_map_icon_spritemaps-jp.asm"
 .ELSE
-	.INCLUDE "data/unknown/E1F203.asm"
+	.INCLUDE "data/map/town_map_icon_spritemaps.asm"
 .ENDIF
 
-.INCLUDE "data/unknown/E1F44C.asm"
+.INCLUDE "data/map/town_map_icon_spritemap_pointers.asm"
 
 .INCLUDE "data/map/blinking_town_map_icons.asm"
 
