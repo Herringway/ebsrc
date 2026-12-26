@@ -814,6 +814,8 @@
 
 .INCLUDE "unused/C09ECE.asm"
 
+.INCLUDE "unused/C09EE0.asm"
+
 .INCLUDE "overworld/test_entity_movement_active.asm"
 
 .INCLUDE "overworld/backup_entity_callback_flags_and_disable.asm"
