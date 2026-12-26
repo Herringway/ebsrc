@@ -642,7 +642,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/560.asm"
 
-.INCLUDE "data/events/actionscript_clockwise_spin.asm"
+.INCLUDE "data/events/C34B62.asm"
 
 .INCLUDE "data/events/scripts/564.asm"
 
@@ -768,7 +768,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/825.asm"
 
-.INCLUDE "data/events/cardinal_rotation.asm"
+.INCLUDE "data/events/C362C0.asm"
 
 .INCLUDE "data/events/scripts/826.asm"
 
@@ -1532,7 +1532,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/actionscript_move_in_direction.asm"
 
-.INCLUDE "data/events/actionscript_anim16_collision_check.asm"
+.INCLUDE "data/events/C3AA2B.asm"
 
 .INCLUDE "data/events/actionscript_anim8.asm"
 
@@ -1944,7 +1944,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/171.asm"
 
-.INCLUDE "data/events/cardinal_rotation_copy.asm"
+.INCLUDE "data/events/C3D0A4.asm"
 
 .INCLUDE "data/events/scripts/172.asm"
 
@@ -2042,7 +2042,7 @@ SPRITE_GROUP_PALETTES:
 
 .INCLUDE "data/events/scripts/219.asm"
 
-.INCLUDE "data/events/unused/C3DB7A.asm"
+.INCLUDE "data/events/C3DB7A.asm"
 
 .INCLUDE "data/events/scripts/453.asm"
 
