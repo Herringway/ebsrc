@@ -382,7 +382,7 @@
 
 .INCLUDE "overworld/update_mini_ghost_position.asm"
 
-.INCLUDE "unknown/C0/C0780F.asm"
+.INCLUDE "overworld/determine_party_member_sprite.asm"
 
 .INCLUDE "ending/get_credits_photograph_party_sprite.asm"
 
