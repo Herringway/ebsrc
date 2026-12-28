@@ -15,7 +15,7 @@
 
 .INCLUDE "data/map/overworld_event_music_table.asm"
 
-.BYTE $00, $00, $08, 09, $12, $00, $12, $12, $12, $12
+.INCLUDE "data/unused/CF61DD.asm"
 
 .INCLUDE "data/map/sprite_placement_pointer_table.asm"
 
